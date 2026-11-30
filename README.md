@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/95546174/173563025-5f610607-2f2f-4e56-a9a3-7f93a810d026.PNG" alt="MoviesApp Banner" width="100%" />
+<img src="docs/banner.jpg" alt="MoviesApp Offline LAN Media Streaming Platform Banner" width="100%" />
 
 # MoviesApp | منصة أفلام للشبكات المحلية
 
